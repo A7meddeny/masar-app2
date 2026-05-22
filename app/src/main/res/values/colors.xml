@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_red">#F04D45</color>
+    <color name="brand_red_dark">#D23C35</color>
+    <color name="ink">#101010</color>
+    <color name="ink_2">#181818</color>
+    <color name="ink_3">#202020</color>
+    <color name="line">#2C2C2C</color>
+    <color name="txt">#F4F4F4</color>
+    <color name="txt_dim">#9A9A9A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,3 @@
+-keep class com.masar.portal.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

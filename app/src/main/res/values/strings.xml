@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مسار - المناديب</string>
+    <string name="setup_title">إعداد التطبيق</string>
+    <string name="setup_subtitle">أدخل رابط موقع شركتك للبدء</string>
+    <string name="setup_url_hint">مثال: vr2.umniate.com</string>
+    <string name="setup_continue">متابعة</string>
+    <string name="setup_invalid">الرابط غير صحيح</string>
+    <string name="setup_unreachable">تعذّر الاتصال بالموقع. تأكد من الرابط ومن وجود إنترنت.</string>
+    <string name="setup_change">تغيير الرابط</string>
+    <string name="loading">جاري التحميل…</string>
+    <string name="no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="retry">إعادة المحاولة</string>
+</resources>
